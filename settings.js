@@ -53,13 +53,13 @@ document.addEventListener('DOMContentLoaded', () => {
       aboutContent: {
         likes: `
           <ul class="love-list">
-            <li>Cars that push the limits...</li>
+            <li>fast cars :)</li>
             <li>Fighter jets, especially the Mirage 2000-5F</li>
             <li>Games: War Thunder, Phantom Forces, Phasmophobia</li>
             <li>Subtle gothic aesthetics: black clothes, eyeliner, fishnets...</li>
             <li>Anime like Yofukashi no Uta, Berserk, Chainsaw Man, Made in Abyss...</li>
             <li>Loona. Yes, Loona, from Helluva Boss</li>
-            <li>Cheetahs. Fast, graceful, cute.</li>
+            <li>cheetahs, cute</li>
             <li>Quiet nights, soft music, moments to just… exist.</li>
           </ul>
         `,
@@ -186,13 +186,13 @@ document.addEventListener('DOMContentLoaded', () => {
       aboutContent: {
         likes: `
           <ul class="love-list">
-            <li>Carros que levam o limite ao extremo...</li>
+            <li>carros rápidos :)</li>
             <li>Caças, principalmente o Mirage 2000-5F</li>
             <li>Jogos: War Thunder, Phantom Forces, Phasmophobia</li>
             <li>Estética gótica sutil: roupas pretas, delineado, meia arrastão...</li>
             <li>Animes como Yofukashi no Uta, Berserk, Chainsaw Man, Made in Abyss...</li>
             <li>Loona. Sim, a Loona de Helluva Boss</li>
-            <li>Guepardos. Rápidos, graciosos e fofos.</li>
+            <li>guepardos, fofos</li>
             <li>Noites calmas, música suave e momentos pra só... existir.</li>
           </ul>
         `,

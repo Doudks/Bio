@@ -21,10 +21,8 @@
   sidebar.innerHTML = `
     <div class="sidebar-profile-slot"></div>
 
-    <div class="sidebar-brand" aria-label="moonlit">
+    <div class="sidebar-brand" aria-hidden="true">
       <span class="sidebar-moon" aria-hidden="true">☾</span>
-      <span class="sidebar-word">.moonlit</span>
-      <span class="sidebar-tagline">stay quiet, chase speed</span>
     </div>
 
     <nav class="sidebar-nav" aria-label="Main navigation">
@@ -461,9 +459,9 @@
   const heroQuotes = [
     "at some point, you have to realize that some people can stay in your heart, but not in your life",
     "a dream to cling to in the misery. even if it's a lie, it's what keeps you breathing.",
-    "maybe the tragedy of life isn't what everything ends, but that we rarely know when we're experiencing something for the last time",
+    "maybe the tragedy of life isn't that everything ends, but that we rarely know when we're experiencing something for the last time",
     "when akira cries, it's always for someone else",
-    "even a man who can outrun time itself cannot always escape the consequences of his decisions - berry allen"
+    "even a man who can outrun time itself cannot always escape the consequences of his decisions - Barry Allen"
   ];
   const heroQuote = heroQuotes[Math.floor(Math.random() * heroQuotes.length)];
 
