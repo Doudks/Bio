@@ -33,7 +33,6 @@
       <a href="#favorites-heading"><span aria-hidden="true">▦</span><b>stuff</b></a>
       <a href="#social-heading"><span aria-hidden="true">◎</span><b>socials</b></a>
       <a href="#faq-heading"><span aria-hidden="true">?</span><b>notes</b></a>
-      <a href="#community-heading"><span aria-hidden="true">✎</span><b>guestbook</b></a>
       <button class="sidebar-terminal" type="button"><span aria-hidden="true">›_</span><b>terminal</b></button>
     </nav>
 
@@ -459,6 +458,15 @@
   topbar.className = "vertical-topbar";
   topbar.innerHTML = `<span>☾</span><strong>bio.site</strong><small>/ personal dashboard</small>`;
 
+  const heroQuotes = [
+    "at some point, you have to realize that some people can stay in your heart, but not in your life",
+    "a dream to cling to in the misery. even if it's a lie, it's what keeps you breathing.",
+    "maybe the tragedy of life isn't what everything ends, but that we rarely know when we're experiencing something for the last time",
+    "when akira cries, it's always for someone else",
+    "even a man who can outrun time itself cannot always escape the consequences of his decisions - berry allen"
+  ];
+  const heroQuote = heroQuotes[Math.floor(Math.random() * heroQuotes.length)];
+
   const hero = document.createElement("section");
   hero.className = "vertical-hero";
   hero.id = "moonlit-home";
@@ -471,7 +479,7 @@
         <div><i></i></div>
         <small>100%</small>
       </div>
-      <p>The moon doesn’t compete,<br>yet it outshines the night.</p>
+      <p>${heroQuote}</p>
       <span>thanks for stopping by.</span>
     </div>
     <span class="hero-arrow" aria-hidden="true">⌄</span>`;

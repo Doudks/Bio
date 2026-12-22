@@ -22,7 +22,7 @@
   <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/Doudks/Bio/e433d3c4654a2e2900eb9cebb2055e7228cefdea/favicon-removebg-preview.png">
 
   <meta property="og:title" content="Moonlit Archive">
-  <meta property="og:description" content="Doldie's moonlit personal archive, guestbook, favorites and more.">
+  <meta property="og:description" content="Doldie's moonlit personal archive, favorites and more.">
   <meta property="og:image" content="https://i.imgur.com/N3QvuyO.jpeg">
   <meta property="og:url" content="https://moonlitarchive.space/">
   <link rel="canonical" href="https://moonlitarchive.space/">
@@ -1912,7 +1912,6 @@ body.hover-bg .qotd-box {
 
 <link rel="stylesheet" href="flavors.css">
 <link rel="stylesheet" href="vertical-layout.css">
-<link rel="stylesheet" href="community.css">
 
 </head>
 <body class="loading" data-flavor="vanilla">
@@ -2268,239 +2267,6 @@ body.hover-bg .qotd-box {
 </div>
 </div>
     </section>
-
-    <!-- MOONLIT ARCHIVE / COMMUNITY -->
-    <section id="community" class="community-section" aria-labelledby="community-heading">
-      <div class="community-shell">
-        <div class="community-constellation" aria-hidden="true">
-          <span>✦</span><span>·</span><span>☾</span>
-        </div>
-
-        <header class="community-header">
-          <div>
-            <span class="community-kicker">MOONLIT ARCHIVE / GUESTBOOK</span>
-            <h2 id="community-heading">Leave a trace.</h2>
-            <p>Sign in with your email and leave something behind in the archive.</p>
-          </div>
-
-          <div class="community-view-counter" aria-live="polite">
-            <strong id="site-view-count">—</strong>
-            <span>archive views</span>
-          </div>
-        </header>
-
-        <div class="community-grid">
-          <aside class="community-auth-card" aria-label="Moonlit Archive account">
-            <div id="community-auth-logged-out">
-              <div class="community-auth-tabs" role="tablist" aria-label="Account access">
-                <button id="community-login-tab" class="is-active" type="button" role="tab" aria-selected="true">sign in</button>
-                <button id="community-signup-tab" type="button" role="tab" aria-selected="false">create account</button>
-              </div>
-
-              <form id="community-login-form" class="community-auth-form">
-                <label>
-                  <span>email</span>
-                  <input id="community-login-email" type="email" autocomplete="email" placeholder="you@example.com" required>
-                </label>
-                <label>
-                  <span>password</span>
-                  <input id="community-login-password" type="password" autocomplete="current-password" minlength="6" placeholder="••••••••" required>
-                </label>
-                <button class="community-primary-btn" type="submit">enter the archive</button>
-                <button id="community-forgot-password-btn" class="community-auth-link" type="button">forgot password?</button>
-              </form>
-
-              <form id="community-password-request-form" class="community-auth-form community-recovery-form" hidden>
-                <div class="community-recovery-orb" aria-hidden="true">
-                  <span class="community-recovery-orbit"></span>
-                  <span class="community-recovery-orbit is-small"></span>
-                  <span class="community-recovery-moon">☾</span>
-                  <span class="community-recovery-star">✦</span>
-                </div>
-
-                <div class="community-auth-form-heading community-recovery-heading">
-                  <span class="community-recovery-kicker">ACCOUNT RECOVERY / SECURE LINK</span>
-                  <strong>Find your way back.</strong>
-                  <span>Tell the archive where to send your recovery link.</span>
-                </div>
-
-                <label>
-                  <span>email address</span>
-                  <div class="community-auth-input-wrap">
-                    <span class="community-auth-input-glyph" aria-hidden="true">@</span>
-                    <input id="community-password-request-email" type="email" autocomplete="email" placeholder="you@example.com" required>
-                  </div>
-                </label>
-
-                <div class="community-recovery-note">
-                  <span aria-hidden="true">✦</span>
-                  <p>We'll send a one-time recovery link. If you didn't request it, you can ignore the email.</p>
-                </div>
-
-                <button class="community-primary-btn community-recovery-primary" type="submit">send recovery link</button>
-                <button id="community-password-request-back" class="community-auth-link community-recovery-back" type="button">‹ back to sign in</button>
-              </form>
-
-              <form id="community-password-reset-form" class="community-auth-form community-password-reset-form community-recovery-form" hidden>
-                <div class="community-recovery-orb community-recovery-orb-unlocked" aria-hidden="true">
-                  <span class="community-recovery-orbit"></span>
-                  <span class="community-recovery-orbit is-small"></span>
-                  <span class="community-recovery-keyhole">◇</span>
-                  <span class="community-recovery-star">✦</span>
-                </div>
-
-                <div class="community-auth-form-heading community-recovery-heading">
-                  <span class="community-recovery-kicker">RECOVERY LINK ACCEPTED</span>
-                  <strong>Choose a new key.</strong>
-                  <span>The archive recognizes you. Set a new password to continue.</span>
-                </div>
-
-                <label>
-                  <span>new password</span>
-                  <div class="community-auth-input-wrap">
-                    <span class="community-auth-input-glyph" aria-hidden="true">✦</span>
-                    <input id="community-password-reset-new" type="password" autocomplete="new-password" minlength="6" placeholder="at least 6 characters" required>
-                    <button class="community-password-toggle" type="button" data-target="community-password-reset-new" aria-label="Show password">◉</button>
-                  </div>
-                </label>
-
-                <div class="community-password-strength" aria-live="polite">
-                  <div class="community-password-strength-track"><i id="community-password-strength-bar"></i></div>
-                  <span id="community-password-strength-label">make it hard to guess</span>
-                </div>
-
-                <label>
-                  <span>confirm password</span>
-                  <div class="community-auth-input-wrap">
-                    <span class="community-auth-input-glyph" aria-hidden="true">✦</span>
-                    <input id="community-password-reset-confirm" type="password" autocomplete="new-password" minlength="6" placeholder="repeat password" required>
-                    <button class="community-password-toggle" type="button" data-target="community-password-reset-confirm" aria-label="Show password">◉</button>
-                  </div>
-                </label>
-
-                <div id="community-password-match" class="community-password-match">two matching keys open the same door.</div>
-
-                <button class="community-primary-btn community-recovery-primary" type="submit">seal new password</button>
-              </form>
-
-              <form id="community-signup-form" class="community-auth-form" hidden>
-                <label>
-                  <span>username</span>
-                  <input id="community-signup-username" type="text" autocomplete="username" minlength="3" maxlength="24" pattern="[A-Za-z0-9_]+" placeholder="moon_child" required>
-                </label>
-                <label>
-                  <span>email</span>
-                  <input id="community-signup-email" type="email" autocomplete="email" placeholder="you@example.com" required>
-                </label>
-                <label>
-                  <span>password</span>
-                  <input id="community-signup-password" type="password" autocomplete="new-password" minlength="6" placeholder="at least 6 characters" required>
-                </label>
-                <button class="community-primary-btn" type="submit">create account</button>
-                <small>A confirmation link will be sent to your email.</small>
-              </form>
-            </div>
-
-            <div id="community-auth-logged-in" class="community-account" hidden>
-              <button id="community-account-card" class="community-account-card" type="button" aria-expanded="false" aria-controls="community-account-mini-profile">
-                <div id="community-user-avatar" class="community-user-avatar" aria-hidden="true">M</div>
-
-                <div class="community-account-card-copy">
-                  <small>signed in as</small>
-                  <span class="community-account-card-name-row">
-                    <strong id="community-username">moon_guest</strong>
-                    <em id="community-account-role" class="community-account-role">user</em>
-                  </span>
-                  <span class="community-account-card-hint">view your archive profile</span>
-                </div>
-
-                <span class="community-account-card-arrow" aria-hidden="true">⌄</span>
-              </button>
-
-              <div id="community-account-mini-profile" class="community-account-mini-profile" hidden>
-                <div class="community-account-mini-glow" aria-hidden="true"></div>
-
-                <div class="community-account-mini-topline">
-                  <span>ACCOUNT / ARCHIVE IDENTITY</span>
-                  <button id="community-account-mini-close" type="button" aria-label="Close account profile">×</button>
-                </div>
-
-                <div class="community-account-mini-hero">
-                  <div id="community-account-mini-avatar" class="community-account-mini-avatar" aria-hidden="true">M</div>
-                  <div class="community-account-mini-orbit" aria-hidden="true"></div>
-                </div>
-
-                <div class="community-account-mini-identity">
-                  <strong id="community-account-mini-username">@moon_guest</strong>
-                  <span id="community-account-mini-role" class="community-account-mini-role">user</span>
-                  <p id="community-account-mini-email">—</p>
-                </div>
-
-                <div class="community-account-avatar-controls">
-                  <input
-                    id="community-account-avatar-input"
-                    class="community-account-avatar-input"
-                    type="file"
-                    accept="image/png,image/jpeg,image/webp,image/gif"
-                    hidden
-                  >
-                  <button id="community-account-avatar-button" class="community-account-avatar-button" type="button">
-                    <span aria-hidden="true">✦</span>
-                    change profile picture
-                  </button>
-                  <small id="community-account-avatar-status" class="community-account-avatar-status" aria-live="polite">
-                    PNG, JPG, WEBP or GIF · max 2 MB
-                  </small>
-                </div>
-
-                <div class="community-account-mini-stats">
-                  <div>
-                    <strong id="community-account-mini-comments">—</strong>
-                    <span>comments</span>
-                  </div>
-                  <i></i>
-                  <div>
-                    <strong id="community-account-mini-since">—</strong>
-                    <span>joined archive</span>
-                  </div>
-                </div>
-
-                <p class="community-account-mini-whisper">☾ your trace stays where the night can find it.</p>
-
-                <button id="community-signout-btn" class="community-account-signout" type="button">sign out</button>
-              </div>
-            </div>
-
-            <p id="community-auth-message" class="community-message" aria-live="polite"></p>
-          </aside>
-
-          <div class="community-guestbook-card">
-            <div class="community-guestbook-title">
-              <div>
-                <span>✦ recent comments</span>
-                <h3>Guestbook</h3>
-              </div>
-              <strong id="community-comment-count">0 comments</strong>
-            </div>
-
-            <p id="community-login-notice" class="community-login-notice">Sign in to write a comment.</p>
-
-            <form id="community-comment-form" class="community-comment-form" hidden>
-              <label for="community-comment-body">your message</label>
-              <textarea id="community-comment-body" maxlength="1000" rows="4" placeholder="say something to the night…" required></textarea>
-              <div>
-                <span id="community-comment-length">0 / 1000</span>
-                <button class="community-primary-btn" type="submit">send comment</button>
-              </div>
-            </form>
-
-            <p id="community-comments-status" class="community-comments-status" aria-live="polite">Loading the archive…</p>
-            <div id="community-comments-list" class="community-comments-list"></div>
-            <button id="community-load-more" class="community-load-more" type="button" hidden>load older messages</button>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
   <!-- =========================================================
@@ -2667,8 +2433,6 @@ body.hover-bg .qotd-box {
 <script src="updateLog.js"></script>
 <script src="settings.js"></script>
 <script src="terminal.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script defer src="community.js"></script>
 
   <!-- =========================================================
     GLOBAL CONFIG
